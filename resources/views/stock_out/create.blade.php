@@ -1,4 +1,9 @@
 @extends('layouts.app')
+@section('css')
+<link rel="stylesheet" href="{{ asset('css/stock-out.css') }}">
+@endsection
+
+
 @section('content')
 <h3>Tambah Stock Out</h3>
 <form method="POST" action="{{ route('stock_out.store') }}">@csrf

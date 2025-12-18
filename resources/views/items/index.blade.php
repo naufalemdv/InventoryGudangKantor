@@ -1,4 +1,9 @@
 @extends('layouts.app')
+
+@section('css')
+<link rel="stylesheet" href="{{ asset('css/items.css') }}">
+@endsection
+
 @section('content')
 <div class="d-flex justify-content-between mb-3">
 <h3>Items</h3>

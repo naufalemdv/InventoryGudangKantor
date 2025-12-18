@@ -1,0 +1,12 @@
+.dashboard-card h2 {
+    font-size: 2rem;
+}
+
+#barChart,
+#donutChart {
+    max-height: 250px;
+}
+
+.badge {
+    font-size: .85rem;
+}

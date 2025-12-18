@@ -1,4 +1,10 @@
 @extends('layouts.app')
+
+
+@section('css')
+<link rel="stylesheet" href="{{ asset('css/items.css') }}">
+@endsection
+
 @section('content')
 <h3>Edit Item</h3>
 <form method="POST" action="{{ route('items.update',$item) }}">@csrf @method('PUT')
